@@ -1,3 +1,5 @@
+
+
 # SearchDuplicateFiles
 
 This is a simple script......
@@ -6,7 +8,7 @@ This is a simple script......
 
 ### Usage
 
-1. Move the script (getDupFiles.py) to a folder that you want to reduplicate.
+1. Move the script (getDupFiles.py) to a folder that you want to deduplicate.
 2. Simply run
 ```bash
     python getDupFiles.py
